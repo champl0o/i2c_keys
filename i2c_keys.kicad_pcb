@@ -7271,10 +7271,10 @@
 		(layer "Edge.Cuts")
 		(uuid "6b7e3499-6789-42cc-862a-4c0bbf22a342")
 	)
-	(gr_text "Qwiic"
-		(at 42 70 0)
+	(gr_text "ADDR\n0x20+A"
+		(at 41 74.5 0)
 		(layer "F.SilkS")
-		(uuid "fae27f3c-9100-4890-acd3-9a31b8a55a9b")
+		(uuid "1f84cb7a-2419-460f-9623-b63377033785")
 		(effects
 			(font
 				(size 1 1)
@@ -7283,10 +7283,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "ADDR"
-		(at 42 74.5 0)
+	(gr_text "Qwiic"
+		(at 42 70 0)
 		(layer "F.SilkS")
-		(uuid "1f84cb7a-2419-460f-9623-b63377033785")
+		(uuid "fae27f3c-9100-4890-acd3-9a31b8a55a9b")
 		(effects
 			(font
 				(size 1 1)
