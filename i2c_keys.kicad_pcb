@@ -190,6 +190,32 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d444da97-cd61-41bd-a293-291c40515739")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C49678"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "623eb4d6-010a-4f8e-ab5c-599f46c62b16")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f0b69a81-9df0-49d7-956b-9ee61a6e2d97")
 		(sheetname "/")
@@ -341,6 +367,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff20d717-01ae-4da0-a8b2-f2901da015c5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d60095ad-8f7d-402c-9a34-68e3fd903f8d")
 		(sheetname "/")
 		(sheetfile "i2c_keys.kicad_sch")
@@ -350,7 +389,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.25 1.5)
@@ -696,6 +735,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e63e2e0e-5858-4d9f-b46b-b29e4c754329")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SolderJumper*Bridged12*")
 		(path "/25b3fa9c-38a0-418d-9fe5-3e5f36ffeb97")
 		(sheetname "/")
@@ -707,7 +759,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1,2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -1033,6 +1085,32 @@
 				)
 			)
 		)
+		(property "LCSC" "C17673"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90374473-c112-465d-9310-0d7602e98a72")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C17673"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "556843fe-8af6-42fe-b030-bc72691261d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/513a3052-d36a-49f3-9264-516097c5b535")
 		(sheetname "/")
@@ -1184,6 +1262,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "47e75498-6b32-4254-9709-33d6ecd7d454")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SolderJumper*Bridged12*")
 		(path "/c9e9049c-6637-4828-8878-b87c449b75ea")
 		(sheetname "/")
@@ -1195,7 +1286,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1,2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -1514,6 +1605,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "54779c1e-c9d7-4eaf-8efb-fec5e92db900")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C160404"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35a545ff-b71c-4740-8d5a-9ff521b419e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C160404"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "deeb0c2c-799b-4e25-b82b-513aeebea6c5")
 			(effects
 				(font
 					(size 1 1)
@@ -1959,6 +2076,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "74efd87a-e459-4df1-be7c-cb9febb6dcaa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C7605"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "270cc0eb-c396-4afc-b0f9-c066deab2789")
 			(effects
 				(font
 					(size 1 1)
@@ -2423,6 +2553,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "88aaba81-6cec-469b-a463-f63b0f595ce6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/15d93e87-a69e-4ccc-9fc1-20ba0f9c925e")
 		(sheetname "/")
 		(sheetfile "i2c_keys.kicad_sch")
@@ -2432,7 +2575,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.25 1.5)
@@ -2778,6 +2921,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60232976-9ea4-4eb2-9d8e-743354c91580")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b9e1fb84-57e3-47a9-b0e4-5c49705c94e9")
 		(sheetname "/")
 		(sheetfile "i2c_keys.kicad_sch")
@@ -2787,7 +2943,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.25 1.5)
@@ -3142,6 +3298,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d53937f-95be-420d-b91d-159d4ead83c2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/78106704-f71c-45dd-8298-cecb98635c1b")
 		(sheetname "/")
@@ -3152,7 +3321,7 @@
 				(pins)
 			)
 		)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -3260,6 +3429,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9673c69-0d55-4c20-a64b-c360a03deec4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/84077a39-de40-43c5-a174-065f444c1483")
 		(sheetname "/")
@@ -3270,7 +3452,7 @@
 				(pins)
 			)
 		)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -3377,6 +3559,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0c02cb6-81db-400b-8d19-982b6d38759c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/386a0682-88d2-425c-8448-97ba42d934de")
 		(sheetname "/")
@@ -3387,7 +3582,7 @@
 				(pins "1" "2" "3" "4" "5")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -3652,6 +3847,32 @@
 				)
 			)
 		)
+		(property "LCSC" "C17673"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e202c9e-80e7-4726-b9a6-d157081836a6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C17673"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "471ff1ee-3a87-4765-9841-b51c2697185e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/8bc79003-ce2f-4362-abf9-cf77fafbb66a")
 		(sheetname "/")
@@ -3803,6 +4024,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b0a1b41-fef5-4647-bfee-10a39b2c4b71")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SolderJumper*Bridged12*")
 		(path "/de61345c-95c5-4107-9167-35778a7c51df")
 		(sheetname "/")
@@ -3814,7 +4048,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1,2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -4133,6 +4367,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "abfc0d48-3742-4ef0-890d-63e067680af6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C160404"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33f97c4f-a881-4a14-ae71-50b68257d8bc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C160404"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d33cf45-95c6-4723-ba83-4b823198463e")
 			(effects
 				(font
 					(size 1 1)
@@ -4574,6 +4834,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f31e574d-37e7-4bf1-8aec-7bff1a7b9f4f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/71ec9a1f-19bd-4d27-98ec-514f13d8aff8")
 		(sheetname "/")
@@ -4584,7 +4857,7 @@
 				(pins)
 			)
 		)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -4683,6 +4956,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1dd717a-fd2e-4661-9267-6b5308289616")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9b31edba-2d3d-4ec1-adc9-fec90a7c203b")
 		(sheetname "/")
 		(sheetfile "i2c_keys.kicad_sch")
@@ -4692,7 +4978,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.25 1.5)
@@ -5038,6 +5324,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76fa2262-2ad7-4534-8356-e7f4aec942bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SolderJumper*Bridged*")
 		(path "/22927a61-192c-4d2a-9d1b-7ab3471b28eb")
 		(sheetname "/")
@@ -5049,7 +5348,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -5273,6 +5572,190 @@
 		)
 		(embedded_fonts no)
 	)
+	(footprint "Capacitor_SMD:C_0805_2012Metric"
+		(layer "F.Cu")
+		(uuid "a6182cd5-03d4-41c5-9892-8b99677ada86")
+		(at 52.775 55.495 180)
+		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
+		(tags "capacitor")
+		(property "Reference" "C2"
+			(at 0 -1.68 0)
+			(layer "F.SilkS")
+			(uuid "fa7aa019-2fc1-4cd8-981d-e6b5b463e2d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 0 1.68 0)
+			(layer "F.Fab")
+			(uuid "9093e2d3-9d86-4426-8f03-98a99c0705f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c074d1c2-eb0b-4f15-acda-07569757188e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed4b0984-3e24-43de-96ab-09f6e787f4e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e9e601d0-a7fc-4ecb-8668-d5555840d7c5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cacf94e-6935-440d-a608-57ceec7a2071")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C15850"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bc97de7-1dc3-4fc2-ab42-8db0aaad3335")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/4751c6c2-55bc-4811-b47d-7f0e40f2a289")
+		(sheetname "/")
+		(sheetfile "i2c_keys.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.261252 0.735)
+			(end 0.261252 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6bd91eb4-ef3d-4047-ae3e-fa842060752a")
+		)
+		(fp_line
+			(start -0.261252 -0.735)
+			(end 0.261252 -0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9e6dd1fe-68e8-4d47-b290-9fda9f1599eb")
+		)
+		(fp_rect
+			(start -1.7 -0.98)
+			(end 1.7 0.98)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "be87f352-0fb3-43e4-b062-b4e6b14315cb")
+		)
+		(fp_rect
+			(start -1 -0.625)
+			(end 1 0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "f233b0e2-1e75-41fa-87a0-19fcb055f4f0")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "38195846-04dd-405f-928c-1b8ddbc98ee9")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.95 0 180)
+			(size 1 1.45)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "+3.3V")
+			(pintype "passive")
+			(uuid "658a255d-f36f-4f46-b9fb-469124e4b3a3")
+		)
+		(pad "2" smd roundrect
+			(at 0.95 0 180)
+			(size 1 1.45)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "1611c723-4fbd-4b73-b905-40472e68a490")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Button_Switch_THT:SW_PUSH_6mm"
 		(layer "F.Cu")
 		(uuid "c46dcd3a-153c-446d-b7e5-c2d15c7f78f6")
@@ -5328,6 +5811,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e218a83-9e10-4c33-a5e2-0b38996551af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/489f7639-a1a7-4d15-b929-3395a718062c")
 		(sheetname "/")
 		(sheetfile "i2c_keys.kicad_sch")
@@ -5337,7 +5833,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.25 1.5)
@@ -5683,6 +6179,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17cc395a-54a8-4245-a4ed-5c87ffa072ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/cd0bf26f-184d-48f1-9ec2-07328db6d6c4")
 		(sheetname "/")
 		(sheetfile "i2c_keys.kicad_sch")
@@ -5692,7 +6201,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.25 1.5)
@@ -6038,6 +6547,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8559ec35-6d6f-4d1e-968f-8de122753f1c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/85410191-b4aa-45eb-a411-8e71aee87586")
 		(sheetname "/")
 		(sheetfile "i2c_keys.kicad_sch")
@@ -6047,7 +6569,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.25 1.5)
@@ -6393,6 +6915,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6895198-5f2c-407f-b164-f2b418145d69")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SolderJumper*Bridged*")
 		(path "/8aab2740-6856-4a1e-a77f-6ced3bc2a793")
 		(sheetname "/")
@@ -6404,7 +6939,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -6683,6 +7218,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31f237a1-22d1-4de8-ad42-04449be59126")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/4927f2fd-90f4-484d-a8fd-95b32e9d6972")
 		(sheetname "/")
 		(sheetfile "i2c_keys.kicad_sch")
@@ -6692,7 +7240,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.25 1.5)
@@ -7047,6 +7595,19 @@
 				)
 			)
 		)
+		(property "LCSC Part #" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "490caf8d-695f-4744-a7eb-6104a1f4286b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/52509d39-8b3c-4c83-8594-b12b05bf3529")
 		(sheetname "/")
@@ -7057,7 +7618,7 @@
 				(pins)
 			)
 		)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -7157,6 +7718,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8e73e440-da8a-4d2e-933f-247b06ad10ff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45942804-a2b0-4705-9e15-1afa2b205f1c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part #" "C17414"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2564be9d-4c23-4b4f-aa21-ecdeb341414c")
 			(effects
 				(font
 					(size 1 1)
@@ -7471,6 +8058,14 @@
 		(uuid "41e11322-e582-4885-aab1-4e6b1df034a8")
 	)
 	(segment
+		(start 51.825 57.175)
+		(end 51.5 57.5)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "4665eb8c-9190-4ab6-92b6-1c6e2694afb1")
+	)
+	(segment
 		(start 68.595 68.245)
 		(end 70.245 68.245)
 		(width 0.4)
@@ -7527,6 +8122,14 @@
 		(uuid "aa79c15e-8da3-4417-a9c0-e0d5d7bd460f")
 	)
 	(segment
+		(start 51.825 55.495)
+		(end 51.825 57.175)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "c4801e8a-7503-4ad2-b476-ff43c66eb105")
+	)
+	(segment
 		(start 70.245 68.245)
 		(end 70.5 68.5)
 		(width 0.4)
@@ -7557,6 +8160,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "04d88715-eb89-480f-acd8-df321ed3d451")
+	)
+	(via
+		(at 51.5 57.5)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "227534b8-6020-4774-9551-868e95438a5f")
 	)
 	(via
 		(at 47.5 62)
@@ -7677,6 +8288,14 @@
 		(layer "F.Cu")
 		(net "+3.3V")
 		(uuid "3aaa2553-f9b6-4e13-9e5b-8baa3b9273d9")
+	)
+	(segment
+		(start 53.725 55.495)
+		(end 54.445 55.495)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "3f913601-7a37-4148-955d-cd6252859ecb")
 	)
 	(segment
 		(start 52.5 70.6)
@@ -7853,6 +8472,14 @@
 		(layer "F.Cu")
 		(net "+3.3V")
 		(uuid "e14f25ad-4fa9-45f7-8190-d480db2faeb0")
+	)
+	(segment
+		(start 54.445 55.495)
+		(end 56.95 58)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "e361a350-d43e-4f7b-9b6c-8a70908d8670")
 	)
 	(segment
 		(start 52.4 70.5)
@@ -8840,7 +9467,7 @@
 				(xy 84.777256 54.105739) (xy 84.605739 54.277256) (xy 84.605733 54.277263) (xy 84.458067 54.469706)
 				(xy 84.336777 54.679785) (xy 84.336773 54.679794) (xy 84.243947 54.903895) (xy 84.181161 55.138214)
 				(xy 84.1495 55.378711) (xy 84.1495 55.621288) (xy 84.181161 55.861785) (xy 84.243947 56.096104)
-				(xy 84.326814 56.296162) (xy 84.336776 56.320212) (xy 84.458064 56.530289) (xy 84.458066 56.530292)
+				(xy 84.323897 56.289119) (xy 84.336776 56.320212) (xy 84.458064 56.530289) (xy 84.458066 56.530292)
 				(xy 84.458067 56.530293) (xy 84.605733 56.722736) (xy 84.605739 56.722743) (xy 84.777256 56.89426)
 				(xy 84.777262 56.894265) (xy 84.969711 57.041936) (xy 85.179788 57.163224) (xy 85.4039 57.256054)
 				(xy 85.638211 57.318838) (xy 85.818586 57.342584) (xy 85.878711 57.3505) (xy 85.878712 57.3505)
@@ -9496,13 +10123,30 @@
 				(xy 56.295677 51.826418) (xy 56.295667 51.826421) (xy 56.168192 51.879222) (xy 56.053454 51.955887)
 				(xy 56.053453 51.955888) (xy 54.955887 53.053455) (xy 54.955883 53.053459) (xy 54.945506 53.068992)
 				(xy 54.945505 53.068994) (xy 54.879228 53.168182) (xy 54.879221 53.168195) (xy 54.826421 53.295667)
-				(xy 54.826418 53.295677) (xy 54.7995 53.431004) (xy 54.7995 56.618998) (xy 54.802334 56.633248)
-				(xy 54.796104 56.70284) (xy 54.753239 56.758015) (xy 54.693319 56.780793) (xy 54.647302 56.785494)
-				(xy 54.48088 56.840641) (xy 54.480875 56.840643) (xy 54.331654 56.932684) (xy 54.207684 57.056654)
-				(xy 54.115643 57.205875) (xy 54.115641 57.20588) (xy 54.060494 57.372302) (xy 54.060493 57.372309)
-				(xy 54.05 57.475013) (xy 54.05 57.75) (xy 54.926 57.75) (xy 54.993039 57.769685) (xy 55.038794 57.822489)
-				(xy 55.05 57.874) (xy 55.05 58.126) (xy 55.030315 58.193039) (xy 54.977511 58.238794) (xy 54.926 58.25)
-				(xy 54.050001 58.25) (xy 54.050001 58.524986) (xy 54.060494 58.627698) (xy 54.063409 58.636494)
+				(xy 54.826418 53.295677) (xy 54.7995 53.431004) (xy 54.7995 54.489894) (xy 54.779815 54.556933)
+				(xy 54.727011 54.602688) (xy 54.657853 54.612632) (xy 54.594297 54.583607) (xy 54.569961 54.554991)
+				(xy 54.567712 54.551344) (xy 54.443656 54.427288) (xy 54.350888 54.370069) (xy 54.294336 54.335187)
+				(xy 54.294331 54.335185) (xy 54.256017 54.322489) (xy 54.127797 54.280001) (xy 54.127795 54.28)
+				(xy 54.02501 54.2695) (xy 53.424998 54.2695) (xy 53.42498 54.269501) (xy 53.322203 54.28) (xy 53.3222 54.280001)
+				(xy 53.155668 54.335185) (xy 53.155663 54.335187) (xy 53.006342 54.427289) (xy 52.882288 54.551343)
+				(xy 52.882283 54.551349) (xy 52.880241 54.554661) (xy 52.878247 54.556453) (xy 52.877807 54.557011)
+				(xy 52.877711 54.556935) (xy 52.828291 54.601383) (xy 52.759328 54.612602) (xy 52.695247 54.584755)
+				(xy 52.669168 54.554656) (xy 52.667319 54.551659) (xy 52.667316 54.551655) (xy 52.543345 54.427684)
+				(xy 52.394124 54.335643) (xy 52.394119 54.335641) (xy 52.227697 54.280494) (xy 52.22769 54.280493)
+				(xy 52.124986 54.27) (xy 52.075 54.27) (xy 52.075 56.719999) (xy 52.124972 56.719999) (xy 52.124986 56.719998)
+				(xy 52.227697 56.709505) (xy 52.394119 56.654358) (xy 52.394124 56.654356) (xy 52.543345 56.562315)
+				(xy 52.667318 56.438342) (xy 52.669165 56.435348) (xy 52.670969 56.433724) (xy 52.671798 56.432677)
+				(xy 52.671976 56.432818) (xy 52.72111 56.388621) (xy 52.790073 56.377396) (xy 52.854156 56.405236)
+				(xy 52.880243 56.435341) (xy 52.882288 56.438656) (xy 53.006344 56.562712) (xy 53.155666 56.654814)
+				(xy 53.322203 56.709999) (xy 53.424991 56.7205) (xy 54.025008 56.720499) (xy 54.025016 56.720498)
+				(xy 54.025019 56.720498) (xy 54.081302 56.714748) (xy 54.127797 56.709999) (xy 54.294334 56.654814)
+				(xy 54.408699 56.584273) (xy 54.47609 56.565834) (xy 54.542753 56.586757) (xy 54.561475 56.602132)
+				(xy 54.578409 56.619066) (xy 54.611894 56.680389) (xy 54.60691 56.750081) (xy 54.565038 56.806014)
+				(xy 54.529734 56.824452) (xy 54.480883 56.84064) (xy 54.480875 56.840643) (xy 54.331654 56.932684)
+				(xy 54.207684 57.056654) (xy 54.115643 57.205875) (xy 54.115641 57.20588) (xy 54.060494 57.372302)
+				(xy 54.060493 57.372309) (xy 54.05 57.475013) (xy 54.05 57.75) (xy 54.926 57.75) (xy 54.993039 57.769685)
+				(xy 55.038794 57.822489) (xy 55.05 57.874) (xy 55.05 58.126) (xy 55.030315 58.193039) (xy 54.977511 58.238794)
+				(xy 54.926 58.25) (xy 54.050001 58.25) (xy 54.050001 58.524986) (xy 54.060494 58.627698) (xy 54.063409 58.636494)
 				(xy 54.065812 58.706323) (xy 54.030081 58.766365) (xy 53.967562 58.797558) (xy 53.945704 58.7995)
 				(xy 49.931003 58.7995) (xy 49.82259 58.821065) (xy 49.822589 58.821065) (xy 49.809131 58.823742)
 				(xy 49.795673 58.826419) (xy 49.795671 58.82642) (xy 49.742866 58.848292) (xy 49.742864 58.848293)
@@ -9535,21 +10179,31 @@
 				(xy 41.881342 61.457289) (xy 41.757289 61.581342) (xy 41.665187 61.730663) (xy 41.665185 61.730668)
 				(xy 41.652372 61.769336) (xy 41.610001 61.897203) (xy 41.610001 61.897204) (xy 41.61 61.897204)
 				(xy 41.5995 61.999983) (xy 41.117978 61.999983) (xy 41.117958 61.998227) (xy 41.049952 55.94569)
-				(xy 41.049199 55.878711) (xy 42.1495 55.878711) (xy 42.1495 56.121288) (xy 42.181161 56.361785)
-				(xy 42.243947 56.596104) (xy 42.320448 56.780793) (xy 42.336776 56.820212) (xy 42.458064 57.030289)
-				(xy 42.458066 57.030292) (xy 42.458067 57.030293) (xy 42.605733 57.222736) (xy 42.605739 57.222743)
-				(xy 42.777256 57.39426) (xy 42.777263 57.394266) (xy 42.813931 57.422402) (xy 42.969711 57.541936)
-				(xy 43.179788 57.663224) (xy 43.4039 57.756054) (xy 43.638211 57.818838) (xy 43.815264 57.842147)
-				(xy 43.878711 57.8505) (xy 43.878712 57.8505) (xy 44.121289 57.8505) (xy 44.184736 57.842147) (xy 44.361789 57.818838)
-				(xy 44.5961 57.756054) (xy 44.820212 57.663224) (xy 45.030289 57.541936) (xy 45.222738 57.394265)
-				(xy 45.394265 57.222738) (xy 45.541936 57.030289) (xy 45.663224 56.820212) (xy 45.756054 56.5961)
-				(xy 45.818838 56.361789) (xy 45.8505 56.121288) (xy 45.8505 55.878712) (xy 45.849945 55.8745) (xy 45.8389 55.790602)
-				(xy 45.818838 55.638211) (xy 45.756054 55.4039) (xy 45.663224 55.179788) (xy 45.541936 54.969711)
-				(xy 45.481018 54.890321) (xy 45.394266 54.777263) (xy 45.39426 54.777256) (xy 45.222743 54.605739)
-				(xy 45.222736 54.605733) (xy 45.030293 54.458067) (xy 45.030292 54.458066) (xy 45.030289 54.458064)
-				(xy 44.820212 54.336776) (xy 44.78572 54.322489) (xy 44.596104 54.243947) (xy 44.478944 54.212554)
-				(xy 44.361789 54.181162) (xy 44.361788 54.181161) (xy 44.361785 54.181161) (xy 44.121289 54.1495)
-				(xy 44.121288 54.1495) (xy 43.878712 54.1495) (xy 43.878711 54.1495) (xy 43.638214 54.181161) (xy 43.403895 54.243947)
+				(xy 41.049199 55.878711) (xy 42.1495 55.878711) (xy 42.1495 56.121288) (xy 42.180243 56.354815)
+				(xy 42.181162 56.361789) (xy 42.201675 56.438345) (xy 42.243947 56.596104) (xy 42.330895 56.806014)
+				(xy 42.336776 56.820212) (xy 42.458064 57.030289) (xy 42.458066 57.030292) (xy 42.458067 57.030293)
+				(xy 42.605733 57.222736) (xy 42.605739 57.222743) (xy 42.777256 57.39426) (xy 42.777263 57.394266)
+				(xy 42.813931 57.422402) (xy 42.969711 57.541936) (xy 43.179788 57.663224) (xy 43.4039 57.756054)
+				(xy 43.638211 57.818838) (xy 43.815264 57.842147) (xy 43.878711 57.8505) (xy 43.878712 57.8505)
+				(xy 44.121289 57.8505) (xy 44.184736 57.842147) (xy 44.361789 57.818838) (xy 44.5961 57.756054)
+				(xy 44.820212 57.663224) (xy 45.030289 57.541936) (xy 45.222738 57.394265) (xy 45.394265 57.222738)
+				(xy 45.541936 57.030289) (xy 45.663224 56.820212) (xy 45.756054 56.5961) (xy 45.818838 56.361789)
+				(xy 45.8505 56.121288) (xy 45.8505 56.019986) (xy 50.825001 56.019986) (xy 50.835494 56.122697)
+				(xy 50.890641 56.289119) (xy 50.890643 56.289124) (xy 50.982684 56.438345) (xy 51.106654 56.562315)
+				(xy 51.255875 56.654356) (xy 51.25588 56.654358) (xy 51.422302 56.709505) (xy 51.422309 56.709506)
+				(xy 51.525019 56.719999) (xy 51.574999 56.719998) (xy 51.575 56.719998) (xy 51.575 55.745) (xy 50.825001 55.745)
+				(xy 50.825001 56.019986) (xy 45.8505 56.019986) (xy 45.8505 55.878712) (xy 45.850262 55.876905)
+				(xy 45.828266 55.709823) (xy 45.821055 55.655051) (xy 45.818838 55.638211) (xy 45.756054 55.4039)
+				(xy 45.663224 55.179788) (xy 45.54211 54.970013) (xy 50.825 54.970013) (xy 50.825 55.245) (xy 51.575 55.245)
+				(xy 51.575 54.27) (xy 51.574999 54.269999) (xy 51.525029 54.27) (xy 51.525011 54.270001) (xy 51.422302 54.280494)
+				(xy 51.25588 54.335641) (xy 51.255875 54.335643) (xy 51.106654 54.427684) (xy 50.982684 54.551654)
+				(xy 50.890643 54.700875) (xy 50.890641 54.70088) (xy 50.835494 54.867302) (xy 50.835493 54.867309)
+				(xy 50.825 54.970013) (xy 45.54211 54.970013) (xy 45.541936 54.969711) (xy 45.468667 54.874225)
+				(xy 45.394266 54.777263) (xy 45.39426 54.777256) (xy 45.222743 54.605739) (xy 45.222736 54.605733)
+				(xy 45.030293 54.458067) (xy 45.030292 54.458066) (xy 45.030289 54.458064) (xy 44.820212 54.336776)
+				(xy 44.816376 54.335187) (xy 44.596104 54.243947) (xy 44.478944 54.212554) (xy 44.361789 54.181162)
+				(xy 44.361788 54.181161) (xy 44.361785 54.181161) (xy 44.121289 54.1495) (xy 44.121288 54.1495)
+				(xy 43.878712 54.1495) (xy 43.878711 54.1495) (xy 43.638214 54.181161) (xy 43.403895 54.243947)
 				(xy 43.179794 54.336773) (xy 43.179785 54.336777) (xy 42.969706 54.458067) (xy 42.777263 54.605733)
 				(xy 42.777256 54.605739) (xy 42.605739 54.777256) (xy 42.605733 54.777263) (xy 42.458067 54.969706)
 				(xy 42.336777 55.179785) (xy 42.336773 55.179794) (xy 42.243947 55.403895) (xy 42.181161 55.638214)

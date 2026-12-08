@@ -639,14 +639,44 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSL",
+          "name": "LCSL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Part #",
+          "name": "LCSC Part #",
+          "show": true
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
-      "sort_asc": true,
-      "sort_field": "Reference"
+      "name": "",
+      "sort_asc": false,
+      "sort_field": "Footprint"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -689,7 +719,7 @@
         "uuid": "06d4268a-8f8d-424b-b6be-fa9b06e84d07"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-28,C1,H1-4,J1-3,JP1-9,R1-3,SW1-8,U1",
+    "used_designators": "#FLG1-2,#PWR1-28,C1-2,H1-4,J1-3,JP1-9,R1-3,SW1-8,U1",
     "variants": []
   },
   "sheets": [
