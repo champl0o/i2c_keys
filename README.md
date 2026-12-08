@@ -1,11 +1,11 @@
 # I2C Keys
 
-8 buttons on I2C. One PCF8574T, two Qwiic ports. Read all keys with one byte.
+8 buttons on I2C. One PCF8574T, two Qwiic ports. All keys info is passed within 1 byte.
 
 ![3D render](docs/render-iso.png)
 
-| Top | Bottom |
-|-----|--------|
+| Top                         | Bottom                            |
+| --------------------------- | --------------------------------- |
 | ![top](docs/render-top.png) | ![bottom](docs/render-bottom.png) |
 
 ## Spec
@@ -22,11 +22,11 @@
 **J2, J3:** Qwiic / STEMMA QT (JST SH 4-pin). Same bus, so boards chain.
 
 | Pin | Signal |
-|-----|--------|
-| 1 | GND |
-| 2 | 3.3V |
-| 3 | SDA |
-| 4 | SCL |
+| --- | ------ |
+| 1   | GND    |
+| 2   | 3.3V   |
+| 3   | SDA    |
+| 4   | SCL    |
 
 **J1:** 2.54 mm header, 5 pins: `GND 3.3V SDA SCL INT`. Only J1 has INT.
 
@@ -35,15 +35,15 @@
 Key press pulls pin to GND. Pressed = `0`.
 
 | Key | Pin | Bit |
-|-----|-----|-----|
-| SW1 | P0 | 0 |
-| SW2 | P1 | 1 |
-| SW3 | P2 | 2 |
-| SW4 | P3 | 3 |
-| SW5 | P4 | 4 |
-| SW6 | P5 | 5 |
-| SW7 | P6 | 6 |
-| SW8 | P7 | 7 |
+| --- | --- | --- |
+| SW1 | P0  | 0   |
+| SW2 | P1  | 1   |
+| SW3 | P2  | 2   |
+| SW4 | P3  | 3   |
+| SW5 | P4  | 4   |
+| SW6 | P5  | 5   |
+| SW7 | P6  | 6   |
+| SW8 | P7  | 7   |
 
 Top row is SW1–SW4, left to right. Bottom row is SW8–SW5, left to right.
 
@@ -51,10 +51,10 @@ Top row is SW1–SW4, left to right. Bottom row is SW8–SW5, left to right.
 
 All solder jumpers ship bridged. Cut a trace to change one.
 
-| Jumper | Does | Default | Change |
-|--------|------|---------|--------|
-| JP1, JP2 | 4.7k pull-up on SCL / SDA | on | Cut both if another board on the bus already has pull-ups |
-| JP5, JP4, JP3 | A0, A1, A2 | GND (0) | Cut pads 1–2, bridge 2–3 → 3.3V (1) |
+| Jumper        | Does                      | Default | Change                                                    |
+| ------------- | ------------------------- | ------- | --------------------------------------------------------- |
+| JP1, JP2      | 4.7k pull-up on SCL / SDA | on      | Cut both if another board on the bus already has pull-ups |
+| JP5, JP4, JP3 | A0, A1, A2                | GND (0) | Cut pads 1–2, bridge 2–3 → 3.3V (1)                    |
 
 Address = `0x20 + (A2<<2 | A1<<1 | A0)`. Fit a PCF8574AT instead to get 0x38–0x3F (same footprint).
 
@@ -62,30 +62,17 @@ Address = `0x20 + (A2<<2 | A1<<1 | A0)`. Fit a PCF8574AT instead to get 0x38–0
 
 `INT` is active low and open drain, pulled up by R3 (10k). It goes low when any key changes state and goes high again after a read. Poll it instead of the bus.
 
-## Read
-
-Pins power up high, so they work as inputs without setup.
-
-```cpp
-#include <Wire.h>
-
-uint8_t readKeys() {
-  Wire.requestFrom(0x20, 1);
-  return ~Wire.read();  // bit n set = SW(n+1) pressed
-}
-```
-
 ## BOM
 
-| Ref | Value | Footprint |
-|-----|-------|-----------|
-| U1 | PCF8574T | SOIC-16W 7.5×10.3 mm |
-| SW1–SW8 | Tactile push | 6 mm THT |
-| R1, R2 | 4.7k | 0805 |
-| R3 | 10k | 0805 |
-| C1 | 100nF | 0805 |
-| J1 | 1×5 header | 2.54 mm |
-| J2, J3 | JST SH 4-pin | SM04B-SRSS-TB |
+| Ref      | Value        | Footprint             |
+| -------- | ------------ | --------------------- |
+| U1       | PCF8574T     | SOIC-16W 7.5×10.3 mm |
+| SW1–SW8 | Tactile push | 6 mm THT              |
+| R1, R2   | 4.7k         | 0805                  |
+| R3       | 10k          | 0805                  |
+| C1       | 100nF        | 0805                  |
+| J1       | 1×5 header  | 2.54 mm               |
+| J2, J3   | JST SH 4-pin | SM04B-SRSS-TB         |
 
 ## Files
 
